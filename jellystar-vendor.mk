@@ -583,7 +583,6 @@ PRODUCT_COPY_FILES += \
     vendor/unihertz/jellystar/proprietary/vendor/etc/watermark1.jpg:$(TARGET_COPY_OUT_VENDOR)/etc/watermark1.jpg \
     vendor/unihertz/jellystar/proprietary/vendor/etc/wfd_source_capability.csv:$(TARGET_COPY_OUT_VENDOR)/etc/wfd_source_capability.csv \
     vendor/unihertz/jellystar/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
-    vendor/unihertz/jellystar/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
     vendor/unihertz/jellystar/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/unihertz/jellystar/proprietary/vendor/etc/xgf.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/xgf.cfg \
     vendor/unihertz/jellystar/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
@@ -1205,7 +1204,6 @@ PRODUCT_PACKAGES += \
     libvia-ril \
     libviamipc-ril \
     libvpu \
-    libwifi-hal-mtk \
     libwifical \
     libwifinvram \
     libwifitest \
